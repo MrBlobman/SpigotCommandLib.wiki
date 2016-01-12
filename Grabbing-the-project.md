@@ -22,7 +22,15 @@ build.gradle:
 repositories {
     mavenLocal()
 }
+configurations {
+    shade
+    shade.transitive = false
+    compile.extendsFrom(shade)
+}
 dependencies {
-    compile group: 'io.github.mrblobman', name: 'SpigotCommandLib', version: '1.0'
+    shade group: 'io.github.mrblobman', name: 'SpigotCommandLib', version: '1.2'
+}
+jar {
+    from configurations.shade.collect { it.isDirectory() ? it : zipTree(it) }
 }
 ```
