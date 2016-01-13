@@ -4,6 +4,8 @@ Once you have the dependency setup we can start using the API. There are current
 command types that you should become familiar with as they are all quite powerful when used
 correctly.
 
+It may be useful to have the [javadocs](http://mrblobman.github.io/SpigotCommandLib/build/reports/apiDocs/) open during this tutorial as well as for future reference.
+
 1. [[A standard command|Create-a-simple-command]]. This command is a basic command with pre-handled
 [[argument type parsing|Arguments]]. It supports all the goodies like argument descriptions, permissions, description
 and full sub command path.
