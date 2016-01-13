@@ -4,6 +4,7 @@ This command type is an extension of a [[sub command|creating-a-sub-command]], s
 
 A fragmented command allows for the definition of a command who's execution consists of multiple executions. For example adding items to a bag. You may supply your own context and SpigotCommandLib will happily track and deliver it for you.
 
+####Example
 ```java
 public class FragmentTest implements FragmentedCommandHandler<FragmentTest.MyContext> {
     public static class MyContext extends FragmentExecutionContext {
@@ -80,6 +81,7 @@ All fragmented command handlers __should__ have a command with a default state a
 
 If the sender is not in the state given for a handle then the sender cannot execute that handle.
 
+####Registering our fragmented commands
 Just as expected, it is nice a easy to register all of these commands.
 ```java
 public class SamplePlugin extends JavaPlugin {
